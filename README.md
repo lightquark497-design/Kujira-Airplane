@@ -8,7 +8,7 @@
 
 C@I_Press(QPU-ARK網が創り出す量子AI銀河統制エコシステム）とそれを取り巻く人類歴史スペクラクル物語
 # 🐋 Kujira Airplane — 『SSS（シリウス・シュメール・サーガ）』＆『QPU-ARK / C＠I_Press』未来社会への誘い
-... (以下、既存の日本語本文)
+
 
 <img width="1240" height="649" alt="image" src="https://github.com/user-attachments/assets/0d3c0587-c2cb-460d-9c0e-0f856ea38ead" />
 
