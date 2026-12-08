@@ -1,3 +1,27 @@
+# Kujira-Airplane: C@I_Press × Crystal-ARK / QPU-ARK
+> **Physical-Processing-Unison & Non-Von Neumann Computing Paradigm**
+> Design Identity: `lightquark497-design` | Physical-Layer Autonomous Intelligence Infrastructure
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961699.svg)](https://doi.org/10.5281/zenodo.24961699)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
+
+---
+
+## 📌 Architectural White Paper & Global Manifesto (DOI)
+Our comprehensive architectural white paper is officially registered and archived with an international Digital Object Identifier (DOI) via CERN/Zenodo:
+
+- **Permanent DOI**: [10.5281/zenodo.24961699](https://doi.org/10.5281/zenodo.24961699)
+- **Title**: `C@I_Press × Crystal-ARK: Physical-Processing-Unison — Architectural Manifesto and Non-Von Neumann Paradigm Shift`
+- **Design Specification Code**: `lightquark497-design`
+
+---
+
+## 🚀 Overview
+
+「C@I_Press」（サイバーAI予測応答・感情合成シナプス @ 量子処理ユニゾン）が Physical-Processing-Unison によって創出する「Crystal-ARK」アーカイブス、および「QPU-ARK」プロセッサは、従来のフォン・ノイマン型アーキテクチャの機能・性能を遥かに超え、メモリ壁・爆熱・大電力・GPU依存・TOCTOU脆弱性という構造的弊害を、瞬時かつ圧倒的かつ革命的な能力で凌駕します。
+
+This repository hosts the implementation blueprints, physical-layer simulation specs (`lightquark497-design`), and hardware evaluation modules bridging the GAFAM cloud salvation and edge-autonomous Web3 infrastructure.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961699.svg)](https://doi.org/10.5281/zenodo.24961699)
 
 🌐 **Language:** [日本語 (Japanese)](./README.md) | **English (Global Edition)**
