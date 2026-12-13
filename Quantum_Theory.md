@@ -483,7 +483,7 @@ endmodule
 
 ---
 
-## 5. 16段CORDIC RTL、2量子ビット（$\mathbb{H} \otimes \mathbb{H}$）、Zitterbewegung・量子誤り訂正
+## 5. 16段CORDIC RTL、2量子ビット $$(\mathbb{H} \otimes_{\mathbb{R}} \mathbb{H} \cong M_4(\mathbb{R}))$$、Zitterbewegung・量子誤り訂正
 
 ### 5.1 CORDICモジュールのVerilog HDLコード（16段パイプライン）
 
