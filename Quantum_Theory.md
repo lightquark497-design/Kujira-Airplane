@@ -13,7 +13,7 @@
 2. [導出プロセス・スピン対応・非可換性の実装手法](#2-導出プロセススピン対応非可換性の実装手法)
 3. [数値シミュレーション（Python）・高次元拡張・ハードウェア最適化](#3-数値シミュレーションpython高次元拡張ハードウェア最適化)
 4. [複素4元数・8元数シミュレーション、Verilogバタフライ乗算器、偏光・デコヒーレンスモデル](#4-複素4元数8元数シミュレーションverilogバタフライ乗算器偏光デコヒーレンスモデル)
-5. [16段CORDIC RTL、2量子ビット $$(\mathbb{H} \otimes_{\mathbb{R}} \mathbb{H} \cong M_4(\mathbb{R}))$$、Zitterbewegung・量子誤り訂正](#5-16段cordic-rtl2量子ビットmathb Bh-otimes-mathbbh-zitterbewegung量子誤り訂正)
+5. [16段CORDIC RTL、2量子ビット (H⊗RH≅M4(R))、Zitterbewegung・量子誤り訂正](#5-16段cordic-rtl2量子ビット-hrhm4rzitterbewegung量子誤り訂正)
 6. [FPGA量子エミュレータ統合アーキテクチャ、時空代数 $Cl_{1,3}$、量子化トレードオフ](#6-fpga量子エミュレータ統合アーキテクチャ時空代数-cl_13量子化トレードオフ)
 7. [量子化シミュレータ、FPGAトップレベルRTL、時空代数 $Cl_{1,3}$ ライブラリ](#7-量子化シミュレータfpgaトップレベルrtl時空代数-cl_13-ライブラリ)
 8. [テストベンチ、HBM/DDR4キャッシュタイリング、時空代数ディラックソルバー](#8-テストベンチhbmddr4キャッシュタイリング時空代数ディラックソルバー)
@@ -483,7 +483,7 @@ endmodule
 
 ---
 
-## 5. 16段CORDIC RTL、2量子ビット $$(\mathbb{H} \otimes_{\mathbb{R}} \mathbb{H} \cong M_4(\mathbb{R}))$$、Zitterbewegung・量子誤り訂正
+## 5. 16段CORDIC RTL、2量子ビット (H⊗RH≅M4(R))、Zitterbewegung・量子誤り訂正
 
 ### 5.1 CORDICモジュールのVerilog HDLコード（16段パイプライン）
 
