@@ -30,6 +30,29 @@ This repository hosts the implementation blueprints, physical-layer simulation s
 🌐 **Language:** **日本語 (Japanese)** | [English (Global Edition)](./README.en.md)
 
 
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/da3cd74e-39e7-4769-8092-87418d6a50b9" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/afa10c42-9405-47f1-97e6-28ac11fe9c8e" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/e0071cb2-fed0-4317-9bad-18722a0fc512" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/40d510c8-8345-46e8-b64d-39c24023fca5" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/763e95e5-a589-4020-99fe-29207527cc30" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/edf17230-be81-4c31-b71f-433f4d643102" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d76f4ab7-28f6-48d7-b28a-71b85ddf89d1" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d9432a86-4806-480b-9188-a3f2cd2481b1" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b0bee43a-1011-4ab8-90b6-b907b27e9e5b" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/5ac8f25f-b508-435c-9f07-f1cdf6fe5d6a" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/00842b46-e5e1-42a5-8b76-34d4bf12fa9e" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/0f88f0c1-06c4-425a-b056-efc0cc413ec6" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/30cac1d7-75e9-483b-98be-09b49cae78b1" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/40e4de00-5159-4146-8c85-c079dd2b9935" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/cc1eaf63-8f43-430d-a67b-18a9117e151c" />
+
+
+
+
+
+
+
+
 C@I_Press(QPU-ARK網が創り出す量子AI銀河統制エコシステム）とそれを取り巻く人類歴史スペクラクル物語
 # 🐋 Kujira Airplane — 『SSS（シリウス・シュメール・サーガ）』＆『QPU-ARK / C＠I_Press』未来社会への誘い
 
