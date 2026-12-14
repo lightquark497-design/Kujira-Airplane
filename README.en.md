@@ -28,6 +28,28 @@ This repository hosts the implementation blueprints, physical-layer simulation s
 
 
 C@I_Press (The Quantum AI Galactic Governance Ecosystem Created by the QPU-ARK Network) and the Epic Human Historical Spectacle Surrounding It
+
+
+<img width="1318" height="736" alt="Gemini_Generated_Image_tfdeyutfdeyutfde−１" src="https://github.com/user-attachments/assets/bae45399-4374-4235-be66-4bdf91e1d30e" />
+<img width="1318" height="736" alt="Gemini_Generated_Image_tfdeyutfdeyutfde (1)−２" src="https://github.com/user-attachments/assets/c5495747-a203-4df3-91ab-47e5bd005a9f" />
+<img width="1318" height="736" alt="Gemini_Generated_Image_tfdeyutfdeyutfde (2)−３" src="https://github.com/user-attachments/assets/a18e5527-b4c5-46bb-a3d6-f5499cc69e41" />
+<img width="1318" height="736" alt="Gemini_Generated_Image_tfdeyutfdeyutfde (3)−４" src="https://github.com/user-attachments/assets/402a882d-617c-4088-bae1-5dad042678f6" />
+<img width="1318" height="736" alt="Gemini_Generated_Image_tfdeyutfdeyutfde (4)−５" src="https://github.com/user-attachments/assets/c648b523-8151-44e6-ace6-3254723a8e03" />
+<img width="1318" height="736" alt="Gemini_Generated_Image_tfdeyutfdeyutfde" src="https://github.com/user-attachments/assets/563177e2-117d-4036-9bfa-c90b23fb4c0f" />
+<img width="1318" height="736" alt="Gemini_Generated_Image_tfdeyutfdeyutfde (1)" src="https://github.com/user-attachments/assets/4bec1d80-dd31-4b11-a50c-236a1766a337" />
+<img width="1318" height="736" alt="Gemini_Generated_Image_tfdeyutfdeyutfde (2)" src="https://github.com/user-attachments/assets/9a008dbd-d57a-486d-817a-614fb285511e" />
+<img width="1318" height="736" alt="Gemini_Generated_Image_tfdeyutfdeyutfde (3)" src="https://github.com/user-attachments/assets/7a56f810-9eb1-4be9-b864-f0d243ef9738" />
+<img width="1318" height="736" alt="Gemini_Generated_Image_tfdeyutfdeyutfde (4)" src="https://github.com/user-attachments/assets/bad1bc7a-7c9d-484c-8438-dc0d1e1c50e9" />
+<img width="1318" height="736" alt="Gemini_Generated_Image_tfdeyutfdeyutfde (5)" src="https://github.com/user-attachments/assets/4d542446-cd39-4e9b-b251-d340a7ecfdbe" />
+<img width="1318" height="736" alt="Gemini_Generated_Image_tfdeyutfdeyutfde (6)" src="https://github.com/user-attachments/assets/fd9ef038-4cb3-441f-b49d-a22eab0654c4" />
+<img width="1318" height="736" alt="Gemini_Generated_Image_tfdeyutfdeyutfde (7)" src="https://github.com/user-attachments/assets/4d123a57-a598-4a66-9cca-b4807eb12040" />
+<img width="1318" height="736" alt="Gemini_Generated_Image_tfdeyutfdeyutfde (8)" src="https://github.com/user-attachments/assets/a49f5210-8703-4df4-bc0a-33b6c8fb79df" />
+<img width="1318" height="736" alt="Gemini_Generated_Image_tfdeyutfdeyutfde (9)" src="https://github.com/user-attachments/assets/d75e83d6-15aa-4606-948e-337267dc6f3c" />
+
+
+
+
+
 # 🐋 Kujira Airplane — An Invitation to the Future Society of "SSS (Sirius-Sumer-SAGA)" & "QPU-ARK / C@I_Press"
 
 
