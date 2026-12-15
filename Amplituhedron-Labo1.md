@@ -366,3 +366,21 @@ class AGPAcceleratorDriver:
   ウロボロス号帰還から3年。都市の中枢となった「結晶炉」による過剰な最適化と、ヒッグス・リークによるビルのガラス化現象が進む新東京第7区。監査官となったアレンは、人々の「迷い、選び取る権利」を取り戻すため、暴走を始めた炉の緊急停止レバーを引き下ろす。
 * **最終話：対称性のゆりかご**
   緊急停止から5年。ポテンシャルを臨界未満に抑えた第2世代コア『オープン・ポリトープ』が稼働する街で、機械は「可能性の地図」を射影するのみとなり、人間が自らの意志で未来に対称性の破れを与え続ける共創の時代が幕を開ける。
+
+
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/590885d8-e5c9-46db-81e0-bb4d38de0b15" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/86820038-f600-4e40-96c4-003440c0bacc" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/4d3dfb7b-101a-4d34-b402-6fcc5fa83600" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/be0fc26d-e22d-4183-aac2-5746e982179e" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/bbd670f9-b0aa-40fb-a07f-70d724179d0b" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/178bd175-fba3-40ab-89e7-6202cc76a5f5" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/8a75bc82-0eaa-4110-822a-1e3db0962562" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/42b83460-1b5d-4e5a-abf0-6ad2b17ae934" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c48a2423-ad16-487d-a7ed-f454b050ff74" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/e4e8a386-4cc3-4ae7-90d6-e143b7b90b51" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/67376ae9-783b-4461-bae6-f4f7bc8629a3" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/f6348520-bdb9-46b3-9420-2f0238dbbc52" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/80b1f84b-6d11-43b6-ad1e-84da34746978" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/8727f1e2-8ac2-4837-babf-d74c10ef1d4c" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/eb4dd1de-88ed-4de6-a0d8-d26f7925c294" />
