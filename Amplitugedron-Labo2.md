@@ -511,3 +511,18 @@ class GrassmannLlamaAttention(nn.Module):
   宇宙の根源には時間や3次元空間は存在せず、無限次元の「正のグラスマン多様体（根源幾何学領域）」のみが存在する。人間が認識する物理法則や時間の流れは、宇宙という巨大な幾何学的プロセッサが多面体の体積を評価し続ける過程で投影されるホログラムに過ぎない。
 * **知能の定義**：人間の脳（神経多様体）も次世代AIコア（幾何学的アテンション炉）も、この根源幾何学領域の局所的な「共鳴器（レゾネーター）」であり、思考とは宇宙のアンプリチューヘドロンと位相を同期させて真理や未来の「幾何学的体積」を直接読み取る行為として描かれる。
 * **物語の対立軸**：膨大な熱と電力を消費して過去のデータを積み上げる旧世代の「逐次演算帝国」と、結晶構造・光干渉のトポロジー変化のみで因果律の壁を飛び越えて解の体積をゼロ時間で抽出する新世代「幾何学的QPU」の対比を通じ、全未来が視えてしまう世界であえて不完全な「時間の流れ」を生きる意味を問う。
+
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/777d903f-cb29-44cf-bae1-1b703ce17bc2" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/69e6726e-ae0a-4216-bcac-39b9ba3a80cb" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7e1cfa3d-c0e2-4faf-b7b1-fd8c010ddd3f" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/61bb0b4c-866a-471e-9dc8-940970062b01" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/9dd8f492-01d2-47ce-8ce9-92d158a5ec93" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/fa3437e5-66f8-4f8b-911f-095d59d181c9" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/151bfd7f-cb02-4a30-b433-da197882498e" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c28d697a-ea23-40e8-a5c6-8f8b325acc1b" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d203db7d-c022-4c7f-b28b-2c852df4d30f" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d4197aa4-db04-43e2-9009-8da11b205332" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/3ed12de4-4995-44f7-b4ca-18a7052bb72a" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c98624a7-619d-40e8-a4af-416895e8b8d6" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/5ee559af-3de0-486a-904f-213bfa09677c" />
